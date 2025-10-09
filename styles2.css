@@ -1,0 +1,21 @@
+.wrapper {
+display: grid;
+grid-template-columns: 1fr 1fr 1fr 1fr;
+gap: 30px;
+margin: 30px;
+}
+body {
+    background-color: #f5f5f5;
+    margin: 0;
+}
+
+.wrapper div {
+background-color: white;
+height: 350px;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+border: solid ;
+border-radius: 20px;
+}

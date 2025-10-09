@@ -1,0 +1,39 @@
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  height: 300px;
+  width: 600px;
+ 
+}
+.wrapper div {
+  background-color: aqua;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.block1 {
+  grid-column-start: 1;
+  grid-column-end: 3;
+  border: solid 3px blue;
+}
+.block2 {
+  border: solid blue;
+}
+.block3 {
+  border: solid blue;
+}
+.block4 {
+  border: solid blue;
+}
+.block5 {
+  border: solid blue;
+}
+.block6 {
+  border: solid blue;
+}
+.block7 {
+  border: solid blue;
+}
+.block8 {
+  border: solid blue;
+}
